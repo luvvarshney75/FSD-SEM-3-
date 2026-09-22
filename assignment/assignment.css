@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+   border-radius: 20%;
+   display: flex;
+   justify-self: center;
+  justify-content: center;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(130, 130, 224);
+}
+
+form {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid rgb(151, 151, 218);
+    border-radius: 20%;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 20%;
+}
+
+input[type="submit"] {
+    background-color: rgb(29, 48, 220);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20%;
+}
+
+input[type="reset"] {
+    background-color: rgb(96, 95, 95);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20%;
+}
