@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-graphql": "^0.12.0"
+  }
+}
